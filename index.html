@@ -117,7 +117,15 @@ select option{background:#0b1433}
 <h2>🎉 Eventos</h2>
 <p class="mu" style="margin:0">Alquilamos la piscina para tu evento: cumpleaños, bodas, integraciones, despedidas de colegio y más. El alquiler incluye:</p>
 <div class="inc"><div>🏊 Piscina climatizada</div><div>🏛️ Salón de eventos</div><div>📺 Televisor</div><div>🔊 Parlante</div><div>📶 Internet</div></div>
-<p style="margin:12px 0 0;padding:12px 14px;border-radius:16px;background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.35);font-size:15px">📌 <b>Separa tu fecha con el 35%</b> del valor del evento, en efectivo o por transferencia.</p>
+<p style="margin:10px 0 0;padding:12px 14px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);font-size:15px">🏰 <b>Extra para cumpleaños de niños:</b> saltarín por <b>$50.000</b>.</p>
+<p style="margin:12px 0 0;padding:12px 14px;border-radius:16px;background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.35);font-size:15px">📌 <b>Separa tu fecha con el 40%</b> del valor del evento, en efectivo o por transferencia.</p>
+<details style="margin:10px 0 0;padding:12px 14px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);font-size:15px"><summary style="cursor:pointer;font-weight:700">📋 Cancelaciones y reprogramación</summary>
+<ul style="margin:8px 0 0;padding-left:20px;display:grid;gap:6px">
+<li>El abono no se devuelve en dinero, pero <b>no lo pierdes</b>: queda para reprogramar tu evento.</li>
+<li>Si necesitas cancelar, avísanos con <b>mínimo 2 días de anticipación</b> y elegimos otra fecha.</li>
+<li>Si no te presentas el día de la reserva, también puedes usar el abono para reprogramar.</li>
+<li>Si el evento no se puede realizar por causas de Pool Bahía, <b>tú eliges</b>: te devolvemos todo el dinero o reprogramamos.</li>
+</ul></details>
 <p class="mu" style="margin:14px 0 0">Mira qué días están libres y elige el tuyo:</p>
 <div class="cn"><button type="button" id="mAnt" aria-label="Mes anterior">‹</button><b id="mTit">Mes</b><button type="button" id="mSig" aria-label="Mes siguiente">›</button></div>
 <div class="cal" id="cal"></div>
@@ -128,7 +136,8 @@ select option{background:#0b1433}
 <form id="fEv" novalidate>
 <div class="row2"><label>Fecha<input id="fFe" type="date" required></label><label>Personas<input id="fPe" type="number" min="1" inputmode="numeric" placeholder="Ej: 40"></label></div>
 <div class="av" id="fAv"></div>
-<label>Tipo de evento<select id="fTi"><option>Cumpleaños</option><option>Boda</option><option>Integración</option><option>Despedida de colegio</option><option>Primera comunión</option><option>Otro</option></select></label>
+<label>Tipo de evento<select id="fTi"><option>Cumpleaños de niños</option><option>Cumpleaños de adultos</option><option>Boda</option><option>Integración</option><option>Despedida de colegio</option><option>Primera comunión</option><option>Otro</option></select></label>
+<label id="fSaL" style="display:flex;align-items:center;gap:10px;margin-top:12px;color:var(--tx);font-size:16px"><input id="fSa" type="checkbox" style="width:22px;height:22px;margin:0;flex:none"> 🏰 Agregar saltarín (+$50.000)</label>
 <label>Tu nombre<input id="fNo" autocomplete="name" placeholder="Ej: Laura Gómez"></label>
 <button class="btn wa" style="margin-top:14px" type="submit">💬 Enviar por WhatsApp</button>
 </form>
@@ -201,10 +210,12 @@ rpc('info_ocupados',{p_desde:now.ymd,p_hasta:h.getFullYear()+'-'+pad(h.getMonth(
 .catch(()=>{$('#calMsg').textContent='No pudimos cargar la disponibilidad. Escríbenos por WhatsApp y te confirmamos la fecha.'})}
 
 // Cotización por WhatsApp con el mensaje ya escrito
+const saVer=()=>{const n=$('#fTi').value==='Cumpleaños de niños';$('#fSaL').style.display=n?'flex':'none';if(!n)$('#fSa').checked=false};
+$('#fTi').addEventListener('change',saVer);saVer();
 $('#fEv').addEventListener('submit',e=>{e.preventDefault();const f=$('#fFe').value,p=$('#fPe').value,t=$('#fTi').value,no=$('#fNo').value.trim();
 if(!f){$('#fFe').focus();const a=$('#fAv');a.className='av no';a.textContent='Elige la fecha del evento.';return}
 const fl=new Date(f+'T12:00').toLocaleDateString('es-CO',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-const msg='Hola Pool Bahía 👋 Quiero cotizar un evento:\n• Tipo: '+t+'\n• Fecha: '+fl+(p?'\n• Personas: '+p:'')+(no?'\n• Nombre: '+no:'')+'\n¿Me cuentan precio y disponibilidad?';
+const msg='Hola Pool Bahía 👋 Quiero cotizar un evento:\n• Tipo: '+t+'\n• Fecha: '+fl+(p?'\n• Personas: '+p:'')+($('#fSa').checked?'\n• Extra: saltarín ($50.000)':'')+(no?'\n• Nombre: '+no:'')+'\n¿Me cuentan precio y disponibilidad?';
 location.href=wa(msg)});
 }
 </script>
