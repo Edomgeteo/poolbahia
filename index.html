@@ -985,8 +985,9 @@
             : j >= 1440
               ? "desde " + art(i)
               : "de " + hm(i) + " a " + hm(j);
-        // Día k a partir de hoy: horario abierto al público (se quitan las
-        // horas del evento; los ratos de menos de 1 hora no se cuentan)
+        // Día k a partir de hoy: horario abierto al público. Si hay evento,
+        // solo se atiende después de que termina el último evento del día
+        // (no se abre antes del evento; ratos de menos de 1 hora no cuentan)
         const dia = (k) => {
           const [y, m, d] = now.ymd.split("-").map(Number),
             x = new Date(y, m - 1, d + k),
@@ -999,7 +1000,14 @@
               [Math.max(a, j), b],
             ]);
           });
-          return { k, f, ev, op: op.filter(([a, b]) => b - a >= 60) };
+          const fin = ev.length ? Math.max(...ev.map(([, j]) => j)) : 0;
+          return {
+            k,
+            f,
+            ev,
+            fin,
+            op: op.filter(([a, b]) => b - a >= 60 && a >= fin),
+          };
         };
         const nomDia = (d, larga) =>
           d.k === 0
@@ -1025,14 +1033,11 @@
           e.classList.remove("ab", "ce");
           if (cur) {
             e.classList.add("ab");
-            s.textContent =
-              "Abierto ahora · hasta " +
-              art(cur[1]) +
-              (t.ev.some(([i]) => i === cur[1]) ? " (luego evento privado)" : "");
+            s.textContent = "Abierto ahora · hasta " + art(cur[1]);
             return;
           }
           e.classList.add("ce");
-          const enEv = t.ev.some(([i, j]) => m >= i && m < j),
+          const enEv = t.ev.length && m < t.fin, // antes o durante el evento
             nx = t.op.find(([a]) => a > m);
           if (nx) {
             s.textContent =
