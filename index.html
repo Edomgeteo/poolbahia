@@ -721,6 +721,21 @@
           grid-template-columns: repeat(2, minmax(0, 1fr));
           gap: 10px;
         }
+        .alt {
+          margin-top: 14px;
+          padding: 14px;
+          border-radius: 16px;
+          background: rgba(255, 255, 255, 0.06);
+          border: 1px solid var(--bd);
+        }
+        .alt[hidden] {
+          display: none;
+        }
+        .alt p {
+          margin: 0 0 10px;
+          color: #c9d6ff;
+          font-size: 15px;
+        }
         .av {
           margin-top: 10px;
           padding: 10px 12px;
@@ -847,6 +862,17 @@
             <svg class="ico" aria-hidden="true"><use href="#i-chat"></use></svg>
             Enviar por WhatsApp
           </button>
+          <div class="alt" id="fAlt" hidden>
+            <p>
+              <b>¿No te hemos respondido?</b> Si en <span id="fAltMin">15</span>
+              minutos no tienes respuesta, escríbele a nuestra línea de eventos
+              y te damos el valor de tu evento.
+            </p>
+            <a class="btn gl" id="fAltBtn" href="#"
+              ><svg class="ico" aria-hidden="true"><use href="#i-chat"></use></svg>
+              Escribir a la línea de eventos <span id="fAltNum"></span
+            ></a>
+          </div>
         </form>
       </section>
 
@@ -888,6 +914,10 @@
       {
         // ---------- Datos que puedes cambiar fácilmente ----------
         const WA = "573212023497";
+        // Segundo número (línea de eventos): se ofrece al pedir una cotización,
+        // por si no le contestan en el primero. Vacío = no se muestra.
+        const WA2 = "573204339777";
+        const ESPERA_MIN = 15; // minutos que se le pide esperar antes de escribir al otro número
         const MAPS = "https://maps.app.goo.gl/ACsFDGTYv2cmFsTN8";
         const SB = "https://zhotvvapkhcfkgaskjxw.supabase.co",
           KEY = "sb_publishable_JhxggMV9J6dKIN_NoEr2Sw_GXdLvFqy";
@@ -1284,8 +1314,25 @@
             (p ? "\n• Personas: " + p : "") +
             (no ? "\n• Nombre: " + no : "") +
             "\n¿Me cuentan precio y disponibilidad?";
+          altCot(msg);
           location.href = wa(msg);
         });
+        // Aviso con el segundo número (queda visible al volver a la página)
+        const altCot = (msg) => {
+          if (!WA2 || !msg) return;
+          $("#fAltMin").textContent = ESPERA_MIN;
+          $("#fAltNum").textContent =
+            "+" + WA2.slice(0, 2) + " " + WA2.slice(2).replace(/(\d{3})(\d{3})(\d+)/, "$1 $2 $3");
+          $("#fAltBtn").href =
+            "https://wa.me/" + WA2 + "?text=" + encodeURIComponent(msg);
+          $("#fAlt").hidden = false;
+          try {
+            sessionStorage.setItem("pbCot", msg);
+          } catch (e) {}
+        };
+        try {
+          altCot(sessionStorage.getItem("pbCot"));
+        } catch (e) {}
       }
     </script>
   </body>
