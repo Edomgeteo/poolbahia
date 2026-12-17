@@ -1,250 +1,1313 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Pool Bahía · Piscina climatizada en Riosucio</title>
-<meta name="description" content="Pool Bahía: piscina climatizada en Riosucio, Caldas. Precios del pasadía, horarios, eventos y reservas por WhatsApp.">
-<meta name="theme-color" content="#0a1840">
-<meta property="og:title" content="Pool Bahía · Piscina climatizada">
-<meta property="og:description" content="Pasadía, horarios y eventos. Reserva por WhatsApp.">
-<meta property="og:image" content="https://edomgeteo.github.io/poolbahia/icon-512.png">
-<meta property="og:url" content="https://edomgeteo.github.io/poolbahia/">
-<link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<style>
-:root{--tx:#eef3ff;--mu:#a9b9e6;--bd:rgba(255,255,255,.14);--ok:#4ade80;--bad:#fb7185;--ac:#5b8cff;--wa:#25d366}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#040917;overflow-x:clip}
-body::before{content:'';position:fixed;inset:0;z-index:-1;background:radial-gradient(700px 520px at 15% -8%,rgba(64,118,255,.55),transparent 70%),radial-gradient(620px 520px at 105% 35%,rgba(22,148,230,.3),transparent 70%),radial-gradient(800px 600px at 50% 120%,rgba(46,76,190,.35),transparent 70%),linear-gradient(180deg,#0a1840,#040917 75%)}
-a{color:inherit}
-.w{max-width:720px;margin:auto;padding:0 16px}
-.card{background:linear-gradient(160deg,rgba(40,64,140,.55),rgba(14,26,66,.72));border:1px solid var(--bd);border-radius:24px;padding:18px;margin:14px 0;box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 8px 22px rgba(0,0,0,.3)}
-h2{font-size:22px;margin:0 0 10px;line-height:1.2}
-.mu{color:var(--mu);font-size:14px}
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:15px 18px;border:0;border-radius:999px;font:700 17px/1.2 inherit;color:#fff;text-decoration:none;cursor:pointer;background:linear-gradient(135deg,#6b97ff,#2f56e0);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 8px 20px rgba(47,86,224,.4)}
-.btn.wa{background:linear-gradient(135deg,#3ee37a,#1da851);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 8px 20px rgba(29,168,81,.35)}
-.btn.gl{background:rgba(255,255,255,.1);border:1px solid var(--bd);box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
-.btn:focus-visible,input:focus-visible,select:focus-visible,.cd:focus-visible{outline:3px solid #9fc0ff;outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-.ico{width:1.2em;height:1.2em;flex:none;display:inline-block;vertical-align:-.24em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-</style>
-</head>
-<body>
-<!-- Íconos vectoriales: un solo trazo, toman el color del texto -->
-<svg style="display:none" aria-hidden="true">
-<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.7A8.4 8.4 0 1 1 21 11.5z"/></symbol>
-<symbol id="i-event" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></symbol>
-<symbol id="i-waves" viewBox="0 0 24 24"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></symbol>
-<symbol id="i-adult" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/></symbol>
-<symbol id="i-child" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><path d="M5 10.5c4 2 10 2 14 0M9 12v9M15 12v9M9 16.5h6"/></symbol>
-<symbol id="i-baby" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 11h.01M15 11h.01M9.5 15.5c1.5 1 3.5 1 5 0M12 3c-1.5 1.5-.5 3.5 1.2 3"/></symbol>
-<symbol id="i-companion" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M19 8v6M22 11h-6"/></symbol>
-<symbol id="i-beer" viewBox="0 0 24 24"><path d="M5 8h12v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/><path d="M17 11h1a3 3 0 0 1 3 3v1a3 3 0 0 1-3 3h-1M9 12v6M13 12v6"/><path d="M5 8a3 3 0 0 1 1.5-5.6A4 4 0 0 1 13 3.2 2.7 2.7 0 0 1 17 8"/></symbol>
-<symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></symbol>
-<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
-<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></symbol>
-<symbol id="i-hall" viewBox="0 0 24 24"><path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M4 18h16M12 2l8 5v2H4V7z"/></symbol>
-<symbol id="i-tv" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="m17 2-5 5-5-5"/></symbol>
-<symbol id="i-speaker" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="14" r="4"/><path d="M12 6h.01"/></symbol>
-<symbol id="i-wifi" viewBox="0 0 24 24"><path d="M12 20h.01M8.5 16.4a5 5 0 0 1 7 0M5 12.9a10 10 0 0 1 14 0M2 8.8a15 15 0 0 1 20 0"/></symbol>
-<symbol id="i-castle" viewBox="0 0 24 24"><path d="M3 21V5h3v3h3V5h6v3h3V5h3v16zM9.5 21v-4a2.5 2.5 0 0 1 5 0v4M3 12h18"/></symbol>
-<symbol id="i-bookmark" viewBox="0 0 24 24"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></symbol>
-<symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M8 11h8M8 16h8"/></symbol>
-<symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
-<symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4 3 7v14l6-3 6 3 6-3V4l-6 3zM9 4v14M15 7v14"/></symbol>
-<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
-<symbol id="i-busy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6M9 9l6 6"/></symbol>
-<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m8.5 12 2.5 2.5 5-5"/></symbol>
-</svg>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>Pool Bahía · Piscina climatizada en Riosucio</title>
+    <meta
+      name="description"
+      content="Pool Bahía: piscina climatizada en Riosucio, Caldas. Precios del pasadía, horarios, eventos y reservas por WhatsApp."
+    />
+    <meta name="theme-color" content="#0a1840" />
+    <meta property="og:title" content="Pool Bahía · Piscina climatizada" />
+    <meta
+      property="og:description"
+      content="Pasadía, horarios y eventos. Reserva por WhatsApp."
+    />
+    <meta property="og:image" content="icon-512.png" />
+    <link rel="icon" href="icon-192.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <style>
+      :root {
+        --tx: #eef3ff;
+        --mu: #a9b9e6;
+        --bd: rgba(255, 255, 255, 0.14);
+        --ok: #4ade80;
+        --bad: #fb7185;
+        --ac: #5b8cff;
+        --wa: #25d366;
+      }
+      * {
+        box-sizing: border-box;
+        min-width: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 70px;
+      }
+      body {
+        margin: 0;
+        color: var(--tx);
+        font:
+          16px/1.5 system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          sans-serif;
+        background: #040917;
+        overflow-x: clip;
+      }
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        background:
+          radial-gradient(
+            700px 520px at 15% -8%,
+            rgba(64, 118, 255, 0.55),
+            transparent 70%
+          ),
+          radial-gradient(
+            620px 520px at 105% 35%,
+            rgba(22, 148, 230, 0.3),
+            transparent 70%
+          ),
+          radial-gradient(
+            800px 600px at 50% 120%,
+            rgba(46, 76, 190, 0.35),
+            transparent 70%
+          ),
+          linear-gradient(180deg, #0a1840, #040917 75%);
+      }
+      a {
+        color: inherit;
+      }
+      .w {
+        max-width: 720px;
+        margin: auto;
+        padding: 0 16px;
+      }
+      .card {
+        background: linear-gradient(
+          160deg,
+          rgba(40, 64, 140, 0.55),
+          rgba(14, 26, 66, 0.72)
+        );
+        border: 1px solid var(--bd);
+        border-radius: 24px;
+        padding: 18px;
+        margin: 14px 0;
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.14),
+          0 8px 22px rgba(0, 0, 0, 0.3);
+      }
+      h2 {
+        font-size: 22px;
+        margin: 0 0 10px;
+        line-height: 1.2;
+      }
+      .mu {
+        color: var(--mu);
+        font-size: 14px;
+      }
+      .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        padding: 15px 18px;
+        border: 0;
+        border-radius: 999px;
+        font: 700 17px/1.2 inherit;
+        color: #fff;
+        text-decoration: none;
+        cursor: pointer;
+        background: linear-gradient(135deg, #6b97ff, #2f56e0);
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.3),
+          0 8px 20px rgba(47, 86, 224, 0.4);
+      }
+      .btn.wa {
+        background: linear-gradient(135deg, #3ee37a, #1da851);
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.3),
+          0 8px 20px rgba(29, 168, 81, 0.35);
+      }
+      .btn.gl {
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid var(--bd);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+      }
+      .btn:focus-visible,
+      input:focus-visible,
+      select:focus-visible,
+      .cd:focus-visible {
+        outline: 3px solid #9fc0ff;
+        outline-offset: 2px;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation: none !important;
+          transition: none !important;
+          scroll-behavior: auto !important;
+        }
+      }
+      .ico {
+        width: 1.2em;
+        height: 1.2em;
+        flex: none;
+        display: inline-block;
+        vertical-align: -0.24em;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.75;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Íconos vectoriales: un solo trazo, toman el color del texto -->
+    <svg style="display: none" aria-hidden="true">
+      <symbol id="i-chat" viewBox="0 0 24 24">
+        <path
+          d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.7A8.4 8.4 0 1 1 21 11.5z"
+        />
+      </symbol>
+      <symbol id="i-event" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="18" rx="2" />
+        <path d="M16 2v4M8 2v4M3 10h18" />
+        <path d="m9 16 2 2 4-4" />
+      </symbol>
+      <symbol id="i-waves" viewBox="0 0 24 24">
+        <path
+          d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"
+        />
+      </symbol>
+      <symbol id="i-adult" viewBox="0 0 24 24">
+        <circle cx="12" cy="7" r="4" />
+        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+      </symbol>
+      <symbol id="i-child" viewBox="0 0 24 24">
+        <circle cx="12" cy="5" r="3" />
+        <path d="M5 10.5c4 2 10 2 14 0M9 12v9M15 12v9M9 16.5h6" />
+      </symbol>
+      <symbol id="i-baby" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path
+          d="M9 11h.01M15 11h.01M9.5 15.5c1.5 1 3.5 1 5 0M12 3c-1.5 1.5-.5 3.5 1.2 3"
+        />
+      </symbol>
+      <symbol id="i-companion" viewBox="0 0 24 24">
+        <circle cx="9" cy="7" r="4" />
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M19 8v6M22 11h-6" />
+      </symbol>
+      <symbol id="i-ban" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <path d="m4.9 4.9 14.2 14.2" />
+      </symbol>
+      <symbol id="i-beer" viewBox="0 0 24 24">
+        <path d="M5 8h12v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z" />
+        <path d="M17 11h1a3 3 0 0 1 3 3v1a3 3 0 0 1-3 3h-1M9 12v6M13 12v6" />
+        <path d="M5 8a3 3 0 0 1 1.5-5.6A4 4 0 0 1 13 3.2 2.7 2.7 0 0 1 17 8" />
+      </symbol>
+      <symbol id="i-card" viewBox="0 0 24 24">
+        <rect x="2" y="5" width="20" height="14" rx="2" />
+        <path d="M2 10h20M6 15h4" />
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M12 6v6l4 2" />
+      </symbol>
+      <symbol id="i-hall" viewBox="0 0 24 24">
+        <path
+          d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M4 18h16M12 2l8 5v2H4V7z"
+        />
+      </symbol>
+      <symbol id="i-tv" viewBox="0 0 24 24">
+        <rect x="2" y="7" width="20" height="14" rx="2" />
+        <path d="m17 2-5 5-5-5" />
+      </symbol>
+      <symbol id="i-speaker" viewBox="0 0 24 24">
+        <rect x="5" y="2" width="14" height="20" rx="2" />
+        <circle cx="12" cy="14" r="4" />
+        <path d="M12 6h.01" />
+      </symbol>
+      <symbol id="i-wifi" viewBox="0 0 24 24">
+        <path
+          d="M12 20h.01M8.5 16.4a5 5 0 0 1 7 0M5 12.9a10 10 0 0 1 14 0M2 8.8a15 15 0 0 1 20 0"
+        />
+      </symbol>
+      <symbol id="i-bookmark" viewBox="0 0 24 24">
+        <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path
+          d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"
+        />
+        <circle cx="12" cy="10" r="3" />
+      </symbol>
+      <symbol id="i-map" viewBox="0 0 24 24">
+        <path d="M9 4 3 7v14l6-3 6 3 6-3V4l-6 3zM9 4v14M15 7v14" />
+      </symbol>
+      <symbol id="i-busy" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <path d="m15 9-6 6M9 9l6 6" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <path d="m8.5 12 2.5 2.5 5-5" />
+      </symbol>
+    </svg>
 
-<style>
-.top{position:sticky;top:0;z-index:5;background:rgba(6,14,40,.92);border-bottom:1px solid rgba(255,255,255,.06)}
-.top .w{display:flex;align-items:center;gap:10px;padding-top:10px;padding-bottom:10px}
-.top img{width:36px;height:36px;border-radius:50%}
-.top b{flex:1;font-size:17px}
-.top nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}
-.top nav a{flex:none;text-decoration:none;font-size:14px;font-weight:600;color:var(--mu);padding:8px 10px;border-radius:999px}
-.top nav a:hover{background:rgba(255,255,255,.08);color:#fff}
-@media(max-width:560px){.top nav{display:none}}
-.hero{text-align:center;padding:34px 0 10px}
-.hero img{width:120px;height:120px;border-radius:32px;box-shadow:0 0 0 4px rgba(255,255,255,.14),0 16px 40px rgba(0,0,0,.45)}
-.hero h1{font-size:clamp(34px,9vw,50px);line-height:1.05;margin:18px 0 6px}
-.hero p{margin:0 auto 18px;max-width:440px;color:#c9d6ff;font-size:17px}
-.est{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid var(--bd);margin-bottom:18px}
-.est i{width:10px;height:10px;border-radius:50%;background:var(--mu)}.est.ab i{background:var(--ok);box-shadow:0 0 0 4px rgba(74,222,128,.25)}.est.ce i{background:var(--bad)}
-.hero .btns{display:grid;gap:10px;max-width:420px;margin:auto}
-</style>
-<header class="top"><div class="w"><img src="icon-192.png" alt=""><b>Pool Bahía</b>
-<nav><a href="#pasadia">Pasadía</a><a href="#horario">Horario</a><a href="#eventos">Eventos</a><a href="#ubicacion">Ubicación</a></nav></div></header>
+    <style>
+      .top {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        background: rgba(6, 14, 40, 0.92);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      }
+      .top .w {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+      }
+      .top img {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+      }
+      .top b {
+        flex: 1;
+        font-size: 17px;
+      }
+      .top nav {
+        display: flex;
+        gap: 4px;
+        overflow-x: auto;
+        scrollbar-width: none;
+      }
+      .top nav::-webkit-scrollbar {
+        display: none;
+      }
+      .top nav a {
+        flex: none;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--mu);
+        padding: 8px 10px;
+        border-radius: 999px;
+      }
+      .top nav a:hover {
+        background: rgba(255, 255, 255, 0.08);
+        color: #fff;
+      }
+      @media (max-width: 560px) {
+        .top nav {
+          display: none;
+        }
+      }
+      .hero {
+        text-align: center;
+        padding: 34px 0 10px;
+      }
+      .hero img {
+        width: 120px;
+        height: 120px;
+        border-radius: 32px;
+        box-shadow:
+          0 0 0 4px rgba(255, 255, 255, 0.14),
+          0 16px 40px rgba(0, 0, 0, 0.45);
+      }
+      .hero h1 {
+        font-size: clamp(34px, 9vw, 50px);
+        line-height: 1.05;
+        margin: 18px 0 6px;
+      }
+      .hero p {
+        margin: 0 auto 18px;
+        max-width: 440px;
+        color: #c9d6ff;
+        font-size: 17px;
+      }
+      .est {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+        font-weight: 700;
+        padding: 7px 14px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid var(--bd);
+        margin-bottom: 18px;
+      }
+      .est i {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--mu);
+      }
+      .est.ab i {
+        background: var(--ok);
+        box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.25);
+      }
+      .est.ce i {
+        background: var(--bad);
+      }
+      /* Aviso de día sin servicio por evento */
+      .aviso {
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+        text-align: left;
+        max-width: 420px;
+        margin: 0 auto 18px;
+        padding: 12px 14px;
+        border-radius: 16px;
+        background: rgba(251, 113, 133, 0.14);
+        border: 1px solid rgba(251, 113, 133, 0.45);
+        font-size: 15px;
+      }
+      .aviso span,
+      #dlgEv p {
+        white-space: pre-line;
+      }
+      .aviso[hidden] {
+        display: none;
+      }
+      .aviso .ico {
+        flex: none;
+        margin-top: 2px;
+        color: var(--bad);
+      }
+      #dlgEv {
+        max-width: 360px;
+        width: calc(100% - 32px);
+        padding: 22px;
+        border: 1px solid var(--bd);
+        border-radius: 22px;
+        background: #0d1a3d;
+        color: var(--tx);
+        text-align: center;
+      }
+      #dlgEv::backdrop {
+        background: rgba(2, 6, 20, 0.7);
+      }
+      #dlgEv h3 {
+        margin: 0 0 8px;
+        font-size: 19px;
+      }
+      #dlgEv p {
+        margin: 0 0 18px;
+        color: #c9d6ff;
+      }
+      #dlgEv .btns {
+        display: grid;
+        gap: 10px;
+      }
+      .hero .btns {
+        display: grid;
+        gap: 10px;
+        max-width: 420px;
+        margin: auto;
+      }
+    </style>
+    <header class="top">
+      <div class="w">
+        <img src="icon-192.png" alt="" /><b>Pool Bahía</b>
+        <nav>
+          <a href="#pasadia">Pasadía</a><a href="#horario">Horario</a
+          ><a href="#eventos">Eventos</a><a href="#ubicacion">Ubicación</a>
+        </nav>
+      </div>
+    </header>
 
-<main class="w">
-<section class="hero">
-<img src="icon-512.png" alt="Logo de Pool Bahía">
-<h1>Pool Bahía</h1>
-<p>Piscina climatizada en Riosucio, Caldas. Ven a pasar el día o celebra tu evento con nosotros.</p>
-<div class="est" id="est"><i></i><span>Horario de hoy</span></div>
-<div class="btns"><a class="btn wa" id="waTop" href="#"><svg class=ico aria-hidden=true><use href=#i-chat></use></svg> Escríbenos por WhatsApp</a><a class="btn gl" href="#eventos"><svg class=ico aria-hidden=true><use href=#i-event></use></svg> Ver fechas para eventos</a></div>
-</section>
+    <main class="w">
+      <section class="hero">
+        <img src="icon-512.png" alt="Logo de Pool Bahía" />
+        <h1>Pool Bahía</h1>
+        <p>
+          Piscina climatizada en Riosucio, Caldas. Ven a pasar el día o celebra
+          tu evento con nosotros.
+        </p>
+        <div class="est" id="est"><i></i><span>Horario de hoy</span></div>
+        <div class="aviso" id="aviso" role="status" hidden>
+          <svg class="ico" aria-hidden="true"><use href="#i-busy"></use></svg>
+          <span></span>
+        </div>
+        <div class="btns">
+          <a class="btn wa" id="waTop" href="#"
+            ><svg class="ico" aria-hidden="true">
+              <use href="#i-chat"></use>
+            </svg>
+            Escríbenos por WhatsApp</a
+          ><a class="btn gl" href="#eventos"
+            ><svg class="ico" aria-hidden="true">
+              <use href="#i-event"></use>
+            </svg>
+            Ver fechas para eventos</a
+          >
+        </div>
+      </section>
 
-<style>
-.pr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:6px}
-.pc{border-radius:20px;padding:16px;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 6px 16px rgba(0,0,0,.3)}
-.pc b{display:block;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pc span{display:block;font-size:26px;font-weight:800;margin-top:4px;font-variant-numeric:tabular-nums}
-.pc.azul{background:linear-gradient(135deg,#3b82f6,#1d4ed8)}.pc.verde{background:linear-gradient(135deg,#22c55e,#15803d)}.pc.bebe{background:linear-gradient(135deg,#4ade80,#16a34a)}.pc.rojo{background:linear-gradient(135deg,#ef4444,#b91c1c)}
-.rg{margin:14px 0 0;padding:0;list-style:none}.rg li{display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.08)}
-</style>
-<section class="card" id="pasadia">
-<h2><svg class=ico aria-hidden=true><use href=#i-waves></use></svg> Pasadía</h2>
-<p class="mu" style="margin:0 0 10px">Ingreso a la piscina climatizada. Valor por persona:</p>
-<div class="pr" id="precios">
-<div class="pc azul"><b><svg class=ico aria-hidden=true><use href=#i-adult></use></svg> Adulto</b><span data-m="azul">$15.000</span></div>
-<div class="pc verde"><b><svg class=ico aria-hidden=true><use href=#i-child></use></svg> Niño</b><span data-m="verde">$12.000</span></div>
-<div class="pc bebe"><b><svg class=ico aria-hidden=true><use href=#i-baby></use></svg> Bebé</b><span>$10.000</span></div>
-<div class="pc rojo"><b><svg class=ico aria-hidden=true><use href=#i-companion></use></svg> Acompañante</b><span data-m="rojo">$5.000</span></div>
-</div>
-<ul class="rg">
-<li><span><svg class=ico aria-hidden=true><use href=#i-beer></use></svg></span><span>Tenemos cervezas, licores y micheladas a la venta.</span></li>
-<li><span><svg class=ico aria-hidden=true><use href=#i-card></use></svg></span><span>Pagas en efectivo o por transferencia.</span></li>
-</ul>
-</section>
+      <style>
+        .pr {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 10px;
+          margin-top: 6px;
+        }
+        .pc {
+          border-radius: 20px;
+          padding: 16px;
+          color: #fff;
+          box-shadow:
+            inset 0 1px 0 rgba(255, 255, 255, 0.3),
+            0 6px 16px rgba(0, 0, 0, 0.3);
+        }
+        .pc b {
+          display: block;
+          font-size: 16px;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+        .pc span {
+          display: block;
+          font-size: 26px;
+          font-weight: 800;
+          margin-top: 4px;
+          font-variant-numeric: tabular-nums;
+        }
+        .pc.azul {
+          background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+        }
+        .pc.verde {
+          background: linear-gradient(135deg, #22c55e, #15803d);
+        }
+        .pc.bebe {
+          background: linear-gradient(135deg, #4ade80, #16a34a);
+        }
+        .pc.rojo {
+          background: linear-gradient(135deg, #ef4444, #b91c1c);
+        }
+        .rg {
+          margin: 14px 0 0;
+          padding: 0;
+          list-style: none;
+        }
+        .rg li {
+          display: flex;
+          gap: 10px;
+          padding: 8px 0;
+          border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+      </style>
+      <section class="card" id="pasadia">
+        <h2>
+          <svg class="ico" aria-hidden="true"><use href="#i-waves"></use></svg>
+          Pasadía
+        </h2>
+        <p class="mu" style="margin: 0 0 10px">
+          Ingreso a la piscina climatizada. Valor por persona:
+        </p>
+        <div class="pr" id="precios">
+          <div class="pc azul">
+            <b
+              ><svg class="ico" aria-hidden="true">
+                <use href="#i-adult"></use>
+              </svg>
+              Adulto</b
+            ><span data-m="azul">$15.000</span>
+          </div>
+          <div class="pc verde">
+            <b
+              ><svg class="ico" aria-hidden="true">
+                <use href="#i-child"></use>
+              </svg>
+              Niño</b
+            ><span data-m="verde">$12.000</span>
+          </div>
+          <div class="pc bebe">
+            <b
+              ><svg class="ico" aria-hidden="true">
+                <use href="#i-baby"></use>
+              </svg>
+              Bebé</b
+            ><span>$10.000</span>
+          </div>
+          <div class="pc rojo">
+            <b
+              ><svg class="ico" aria-hidden="true">
+                <use href="#i-companion"></use>
+              </svg>
+              Acompañante</b
+            ><span data-m="rojo">$5.000</span>
+          </div>
+        </div>
+        <ul class="rg">
+          <li>
+            <span
+              ><svg class="ico" aria-hidden="true">
+                <use href="#i-ban"></use></svg></span
+            ><span>No se permite ingresar comida ni bebidas propias.</span>
+          </li>
+          <li>
+            <span
+              ><svg class="ico" aria-hidden="true">
+                <use href="#i-beer"></use></svg></span
+            ><span>Tenemos cervezas, licores y micheladas a la venta.</span>
+          </li>
+          <li>
+            <span
+              ><svg class="ico" aria-hidden="true">
+                <use href="#i-card"></use></svg></span
+            ><span>Pagas en efectivo o por transferencia.</span>
+          </li>
+        </ul>
+      </section>
 
-<style>
-.hr{width:100%;border-collapse:collapse;font-size:16px}.hr td{padding:11px 4px;border-top:1px solid rgba(255,255,255,.08)}.hr td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.hr tr.hoy td{color:#fff;font-weight:800}.hr tr.hoy td:first-child::after{content:' · hoy';color:#9fc0ff;font-weight:600}
-</style>
-<section class="card" id="horario">
-<h2><svg class=ico aria-hidden=true><use href=#i-clock></use></svg> Horario</h2>
-<table class="hr"><tbody id="hrs">
-<tr data-d="1,2,3,4"><td>Lunes a jueves</td><td>1:00 p. m. – 10:00 p. m.</td></tr>
-<tr data-d="5,6"><td>Viernes y sábado</td><td>1:00 p. m. – 11:00 p. m.</td></tr>
-<tr data-d="0"><td>Domingo</td><td>11:00 a. m. – 10:30 p. m.</td></tr>
-</tbody></table>
-<p class="mu" id="hrNota" style="margin:10px 0 0;font-size:14px"><svg class=ico aria-hidden=true><use href=#i-sun></use></svg> En vacaciones abrimos todos los días. En temporada escolar cerramos los martes.</p>
-</section>
+      <style>
+        .hr {
+          width: 100%;
+          border-collapse: collapse;
+          font-size: 16px;
+        }
+        .hr td {
+          padding: 11px 4px;
+          border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .hr td:last-child {
+          text-align: right;
+          font-variant-numeric: tabular-nums;
+          white-space: nowrap;
+        }
+        .hr tr.hoy td {
+          color: #fff;
+          font-weight: 800;
+        }
+        .hr tr.hoy td:first-child::after {
+          content: " · hoy";
+          color: #9fc0ff;
+          font-weight: 600;
+        }
+      </style>
+      <section class="card" id="horario">
+        <h2>
+          <svg class="ico" aria-hidden="true"><use href="#i-clock"></use></svg>
+          Horario
+        </h2>
+        <table class="hr">
+          <tbody id="hrs">
+            <tr data-d="1,2,3,4">
+              <td>Lunes a jueves</td>
+              <td>1:00 p. m. – 10:00 p. m.</td>
+            </tr>
+            <tr data-d="5,6">
+              <td>Viernes y sábado</td>
+              <td>1:00 p. m. – 11:00 p. m.</td>
+            </tr>
+            <tr data-d="0">
+              <td>Domingo</td>
+              <td>11:00 a. m. – 10:30 p. m.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
 
-<style>
-.inc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0 4px}
-.inc div{display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);font-size:15px;font-weight:600}
-.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-top:10px}.cal em{font-style:normal;text-align:center;font-size:12px;font-weight:700;color:var(--mu)}
-.cd{aspect-ratio:1;border:1px solid transparent;border-radius:11px;font:700 15px/1 inherit;display:flex;align-items:center;justify-content:center;cursor:pointer;color:#fff;padding:0}
-.cd.lib{background:#0f2a1c;color:#86efac;border-color:#166534}.cd.res{background:#4a1222;color:#fecdd3;border-color:#be123c;cursor:not-allowed}.cd.pas{background:rgba(255,255,255,.04);color:#5b6a95;cursor:default}
-.cd.sel{box-shadow:0 0 0 3px #fff}.cd.hoy{outline:2px solid #ffd166;outline-offset:1px}
-.cn{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px}.cn b{font-size:18px}
-.cn button{width:44px;height:44px;border-radius:50%;border:1px solid var(--bd);background:rgba(255,255,255,.1);color:#fff;font-size:22px;cursor:pointer}
-.leg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mu);margin-top:10px}.leg span{display:inline-flex;align-items:center;gap:6px}.leg i{width:14px;height:14px;border-radius:4px;display:inline-block}
-label{display:block;margin:10px 0 0;font-size:14px;color:var(--mu)}
-input,select{width:100%;margin-top:5px;padding:12px 14px;font:16px inherit;color:var(--tx);background:rgba(255,255,255,.07);border:1px solid var(--bd);border-radius:14px}
-select option{background:#0b1433}
-.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.av{margin-top:10px;padding:10px 12px;border-radius:14px;font-size:15px;font-weight:600;display:none}.av.ok{display:block;background:#0f2a1c;color:#86efac}.av.no{display:block;background:#4a1222;color:#fecdd3}
-</style>
-<section class="card" id="eventos">
-<h2><svg class=ico aria-hidden=true><use href=#i-event></use></svg> Eventos</h2>
-<p class="mu" style="margin:0">Alquilamos la piscina para tu evento: cumpleaños, bodas, integraciones, despedidas de colegio y más. El alquiler incluye:</p>
-<div class="inc"><div><svg class=ico aria-hidden=true><use href=#i-waves></use></svg> Piscina climatizada</div><div><svg class=ico aria-hidden=true><use href=#i-hall></use></svg> Salón de eventos</div><div><svg class=ico aria-hidden=true><use href=#i-tv></use></svg> Televisor</div><div><svg class=ico aria-hidden=true><use href=#i-speaker></use></svg> Parlante</div><div><svg class=ico aria-hidden=true><use href=#i-wifi></use></svg> Internet</div></div>
-<p style="margin:10px 0 0;padding:12px 14px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);font-size:15px"><svg class=ico aria-hidden=true><use href=#i-castle></use></svg> <b>Extra para cumpleaños de niños:</b> saltarín por <b>$50.000</b>.</p>
-<p style="margin:12px 0 0;padding:12px 14px;border-radius:16px;background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.35);font-size:15px"><svg class=ico aria-hidden=true><use href=#i-bookmark></use></svg> <b>Separa tu fecha con el 40%</b> del valor del evento, en efectivo o por transferencia.</p>
-<details style="margin:10px 0 0;padding:12px 14px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);font-size:15px"><summary style="cursor:pointer;font-weight:700"><svg class=ico aria-hidden=true><use href=#i-clipboard></use></svg> Cancelaciones y reprogramación</summary>
-<ul style="margin:8px 0 0;padding-left:20px;display:grid;gap:6px">
-<li>El abono no se devuelve en dinero, pero <b>no lo pierdes</b>: queda para reprogramar tu evento.</li>
-<li>Si necesitas cancelar, avísanos con <b>mínimo 2 días de anticipación</b> y elegimos otra fecha.</li>
-<li>Si no te presentas el día de la reserva, también puedes usar el abono para reprogramar.</li>
-<li>Si el evento no se puede realizar por causas de Pool Bahía, <b>tú eliges</b>: te devolvemos todo el dinero o reprogramamos.</li>
-</ul></details>
-<p class="mu" style="margin:14px 0 0">Mira qué días están libres y elige el tuyo:</p>
-<div class="cn"><button type="button" id="mAnt" aria-label="Mes anterior">‹</button><b id="mTit">Mes</b><button type="button" id="mSig" aria-label="Mes siguiente">›</button></div>
-<div class="cal" id="cal"></div>
-<div class="leg"><span><i style="background:#0f2a1c;border:1px solid #166534"></i>Disponible</span><span><i style="background:#4a1222;border:1px solid #be123c"></i>Reservado</span><span><i style="background:rgba(255,255,255,.06)"></i>Ya pasó</span></div>
-<p class="mu" id="calMsg" style="margin:8px 0 0"></p>
+      <style>
+        .inc {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 8px;
+          margin: 10px 0 4px;
+        }
+        .inc div {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          padding: 10px 12px;
+          border-radius: 16px;
+          background: rgba(255, 255, 255, 0.07);
+          border: 1px solid rgba(255, 255, 255, 0.1);
+          font-size: 15px;
+          font-weight: 600;
+        }
+        .cal {
+          display: grid;
+          grid-template-columns: repeat(7, minmax(0, 1fr));
+          gap: 5px;
+          margin-top: 10px;
+        }
+        .cal em {
+          font-style: normal;
+          text-align: center;
+          font-size: 12px;
+          font-weight: 700;
+          color: var(--mu);
+        }
+        .cd {
+          aspect-ratio: 1;
+          border: 1px solid transparent;
+          border-radius: 11px;
+          font: 700 15px/1 inherit;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          cursor: pointer;
+          color: #fff;
+          padding: 0;
+        }
+        .cd.lib {
+          background: #0f2a1c;
+          color: #86efac;
+          border-color: #166534;
+        }
+        .cd.res {
+          background: #4a1222;
+          color: #fecdd3;
+          border-color: #be123c;
+          cursor: not-allowed;
+        }
+        .cd.pas {
+          background: rgba(255, 255, 255, 0.04);
+          color: #5b6a95;
+          cursor: default;
+        }
+        .cd.sel {
+          box-shadow: 0 0 0 3px #fff;
+        }
+        .cd.hoy {
+          outline: 2px solid #ffd166;
+          outline-offset: 1px;
+        }
+        .cn {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 8px;
+          margin-top: 6px;
+        }
+        .cn b {
+          font-size: 18px;
+        }
+        .cn button {
+          width: 44px;
+          height: 44px;
+          border-radius: 50%;
+          border: 1px solid var(--bd);
+          background: rgba(255, 255, 255, 0.1);
+          color: #fff;
+          font-size: 22px;
+          cursor: pointer;
+        }
+        .leg {
+          display: flex;
+          gap: 14px;
+          flex-wrap: wrap;
+          font-size: 13px;
+          color: var(--mu);
+          margin-top: 10px;
+        }
+        .leg span {
+          display: inline-flex;
+          align-items: center;
+          gap: 6px;
+        }
+        .leg i {
+          width: 14px;
+          height: 14px;
+          border-radius: 4px;
+          display: inline-block;
+        }
+        label {
+          display: block;
+          margin: 10px 0 0;
+          font-size: 14px;
+          color: var(--mu);
+        }
+        input,
+        select {
+          width: 100%;
+          margin-top: 5px;
+          padding: 12px 14px;
+          font: 16px inherit;
+          color: var(--tx);
+          background: rgba(255, 255, 255, 0.07);
+          border: 1px solid var(--bd);
+          border-radius: 14px;
+        }
+        select option {
+          background: #0b1433;
+        }
+        .row2 {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 10px;
+        }
+        .av {
+          margin-top: 10px;
+          padding: 10px 12px;
+          border-radius: 14px;
+          font-size: 15px;
+          font-weight: 600;
+          display: none;
+        }
+        .av.ok {
+          display: block;
+          background: #0f2a1c;
+          color: #86efac;
+        }
+        .av.no {
+          display: block;
+          background: #4a1222;
+          color: #fecdd3;
+        }
+      </style>
+      <section class="card" id="eventos">
+        <h2>
+          <svg class="ico" aria-hidden="true"><use href="#i-event"></use></svg>
+          Eventos
+        </h2>
+        <p class="mu" style="margin: 0">
+          Cumpleaños, bodas, integraciones, despedidas de colegio y más. El
+          alquiler incluye:
+        </p>
+        <div class="inc">
+          <div>
+            <svg class="ico" aria-hidden="true">
+              <use href="#i-waves"></use>
+            </svg>
+            Piscina climatizada
+          </div>
+          <div>
+            <svg class="ico" aria-hidden="true"><use href="#i-hall"></use></svg>
+            Salón de eventos
+          </div>
+          <div>
+            <svg class="ico" aria-hidden="true"><use href="#i-tv"></use></svg>
+            Televisor
+          </div>
+          <div>
+            <svg class="ico" aria-hidden="true">
+              <use href="#i-speaker"></use>
+            </svg>
+            Parlante
+          </div>
+          <div>
+            <svg class="ico" aria-hidden="true"><use href="#i-wifi"></use></svg>
+            Internet
+          </div>
+        </div>
+        <p
+          style="
+            margin: 12px 0 0;
+            padding: 12px 14px;
+            border-radius: 16px;
+            background: rgba(255, 209, 102, 0.12);
+            border: 1px solid rgba(255, 209, 102, 0.35);
+            font-size: 15px;
+          "
+        >
+          <svg class="ico" aria-hidden="true">
+            <use href="#i-bookmark"></use>
+          </svg>
+          <b>Separa tu fecha con el 35%</b> del valor del evento, en efectivo o
+          por transferencia.
+        </p>
+        <p class="mu" style="margin: 14px 0 0">
+          Mira qué días están libres y elige el tuyo:
+        </p>
+        <div class="cn">
+          <button type="button" id="mAnt" aria-label="Mes anterior">‹</button
+          ><b id="mTit">Mes</b
+          ><button type="button" id="mSig" aria-label="Mes siguiente">›</button>
+        </div>
+        <div class="cal" id="cal"></div>
+        <div class="leg">
+          <span
+            ><i style="background: #0f2a1c; border: 1px solid #166534"></i
+            >Disponible</span
+          ><span
+            ><i style="background: #4a1222; border: 1px solid #be123c"></i
+            >Reservado</span
+          ><span
+            ><i style="background: rgba(255, 255, 255, 0.06)"></i>Ya pasó</span
+          >
+        </div>
+        <p class="mu" id="calMsg" style="margin: 8px 0 0"></p>
 
-<h2 style="margin-top:22px;font-size:19px">Pide tu cotización</h2>
-<form id="fEv" novalidate>
-<div class="row2"><label>Fecha<input id="fFe" type="date" required></label><label>Personas<input id="fPe" type="number" min="1" inputmode="numeric" placeholder="Ej: 40"></label></div>
-<div class="av" id="fAv"></div>
-<label>Tipo de evento<select id="fTi"><option>Cumpleaños de niños</option><option>Cumpleaños de adultos</option><option>Boda</option><option>Integración</option><option>Despedida de colegio</option><option>Primera comunión</option><option>Otro</option></select></label>
-<label id="fSaL" style="display:flex;align-items:center;gap:10px;margin-top:12px;color:var(--tx);font-size:16px"><input id="fSa" type="checkbox" style="width:22px;height:22px;margin:0;flex:none"> <svg class=ico aria-hidden=true><use href=#i-castle></use></svg> Agregar saltarín (+$50.000)</label>
-<label>Tu nombre<input id="fNo" autocomplete="name" placeholder="Ej: Laura Gómez"></label>
-<button class="btn wa" style="margin-top:14px" type="submit"><svg class=ico aria-hidden=true><use href=#i-chat></use></svg> Enviar por WhatsApp</button>
-</form>
-</section>
+        <h2 style="margin-top: 22px; font-size: 19px">Pide tu cotización</h2>
+        <form id="fEv" novalidate>
+          <div class="row2">
+            <label>Fecha<input id="fFe" type="date" required /></label
+            ><label
+              >Personas<input
+                id="fPe"
+                type="number"
+                min="1"
+                inputmode="numeric"
+                placeholder="Ej: 40"
+            /></label>
+          </div>
+          <div class="av" id="fAv"></div>
+          <label
+            >Tipo de evento<select id="fTi">
+              <option>Cumpleaños</option>
+              <option>Boda</option>
+              <option>Integración</option>
+              <option>Despedida de colegio</option>
+              <option>Primera comunión</option>
+              <option>Otro</option>
+            </select></label
+          >
+          <label
+            >Tu nombre<input
+              id="fNo"
+              autocomplete="name"
+              placeholder="Ej: Laura Gómez"
+          /></label>
+          <button class="btn wa" style="margin-top: 14px" type="submit">
+            <svg class="ico" aria-hidden="true"><use href="#i-chat"></use></svg>
+            Enviar por WhatsApp
+          </button>
+        </form>
+      </section>
 
-<section class="card" id="ubicacion">
-<h2><svg class=ico aria-hidden=true><use href=#i-pin></use></svg> Ubicación</h2>
-<p style="margin:0 0 12px">Riosucio, Caldas</p>
-<div style="display:grid;gap:10px"><a class="btn gl" id="maps" href="#" target="_blank" rel="noopener"><svg class=ico aria-hidden=true><use href=#i-map></use></svg> Ver en Google Maps</a><a class="btn wa" id="waBot" href="#"><svg class=ico aria-hidden=true><use href=#i-chat></use></svg> +57 321 202 3497</a></div>
-</section>
-<p class="mu" style="text-align:center;margin:20px 0 40px">© Pool Bahía · Riosucio, Caldas</p>
-</main>
+      <section class="card" id="ubicacion">
+        <h2>
+          <svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg>
+          Ubicación
+        </h2>
+        <p style="margin: 0 0 12px">Riosucio, Caldas</p>
+        <div style="display: grid; gap: 10px">
+          <a class="btn gl" id="maps" href="#" target="_blank" rel="noopener"
+            ><svg class="ico" aria-hidden="true"><use href="#i-map"></use></svg>
+            Ver en Google Maps</a
+          ><a class="btn wa" id="waBot" href="#"
+            ><svg class="ico" aria-hidden="true">
+              <use href="#i-chat"></use>
+            </svg>
+            +57 321 202 3497</a
+          >
+        </div>
+      </section>
+      <p class="mu" style="text-align: center; margin: 20px 0 40px">
+        © Pool Bahía · Riosucio, Caldas
+      </p>
+    </main>
 
-<script>
-{
-// ---------- Datos que puedes cambiar fácilmente ----------
-const WA='573212023497';
-const MAPS='https://maps.app.goo.gl/ACsFDGTYv2cmFsTN8';
-const SB='https://zhotvvapkhcfkgaskjxw.supabase.co',KEY='sb_publishable_JhxggMV9J6dKIN_NoEr2Sw_GXdLvFqy';
-// Temporada: true = vacaciones (abre todos los días); false = temporada escolar (cierra los martes)
-const VACACIONES=true;
-// Horario: día de la semana (0 = domingo) → [abre, cierra] en minutos
-const H={0:[660,1350],1:[780,1320],2:[780,1320],3:[780,1320],4:[780,1320],5:[780,1380],6:[780,1380]};
-if(!VACACIONES)H[2]=null;
-// ---------------------------------------------------------
-const $=s=>document.querySelector(s),pad=n=>String(n).padStart(2,'0');
-const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
-const money=n=>'$'+Math.round(n).toLocaleString('es-CO');
-const hm=m=>{const h=Math.floor(m/60),mi=m%60,ap=h>=12?'p. m.':'a. m.';return (h%12||12)+(mi?':'+pad(mi):'')+' '+ap};
-$('#waTop').href=$('#waBot').href=wa('Hola Pool Bahía, quiero información sobre el pasadía 🏊');
-$('#maps').href=MAPS;
+    <dialog id="dlgEv" aria-labelledby="dlgEvT">
+      <h3 id="dlgEvT">Aviso importante</h3>
+      <p id="dlgEvP"></p>
+      <div class="btns">
+        <a class="btn wa" id="dlgEvGo" href="#"
+          ><svg class="ico" aria-hidden="true"><use href="#i-chat"></use></svg>
+          Escribir por WhatsApp de todas formas</a
+        ><button type="button" class="btn gl" id="dlgEvNo">Entendido</button>
+      </div>
+    </dialog>
 
-// Hora de Colombia, para saber si está abierto
-const bog=()=>{const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Bogota',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()),g=t=>p.find(x=>x.type===t).value;
-return{dw:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),min:+g('hour')*60+ +g('minute'),ymd:g('year')+'-'+g('month')+'-'+g('day')}};
-const now=bog();
-if(!VACACIONES){$('#hrs').innerHTML='<tr data-d="1,3,4"><td>Lunes, miércoles y jueves</td><td>1:00 p. m. – 10:00 p. m.</td></tr><tr data-d="2"><td>Martes</td><td>Cerrado</td></tr><tr data-d="5,6"><td>Viernes y sábado</td><td>1:00 p. m. – 11:00 p. m.</td></tr><tr data-d="0"><td>Domingo</td><td>11:00 a. m. – 10:30 p. m.</td></tr>';$('#hrNota').innerHTML='<svg class=ico aria-hidden=true><use href=#i-book></use></svg> En temporada escolar cerramos los martes. En vacaciones abrimos todos los días.'}
-document.querySelectorAll('#hrs tr').forEach(r=>{if(r.dataset.d.split(',').includes(String(now.dw)))r.classList.add('hoy')});
-{const e=$('#est'),s=e.querySelector('span'),[a,c]=H[now.dw]||[1e9,0];
-if(now.min>=a&&now.min<c){e.classList.add('ab');s.textContent='Abierto ahora · hasta las '+hm(c)}
-else if(now.min<a){e.classList.add('ce');s.textContent='Cerrado · hoy abrimos a la '+hm(a)}
-else{e.classList.add('ce');const DN=['el domingo','el lunes','el martes','el miércoles','el jueves','el viernes','el sábado'];
-for(let i=1;i<=7;i++){const n=H[(now.dw+i)%7];if(n){s.textContent='Cerrado · '+(i===1?'mañana':DN[(now.dw+i)%7])+' abrimos a la '+hm(n[0]);break}}}}
+    <script>
+      {
+        // ---------- Datos que puedes cambiar fácilmente ----------
+        const WA = "573212023497";
+        const MAPS = "https://maps.app.goo.gl/ACsFDGTYv2cmFsTN8";
+        const SB = "https://zhotvvapkhcfkgaskjxw.supabase.co",
+          KEY = "sb_publishable_JhxggMV9J6dKIN_NoEr2Sw_GXdLvFqy";
+        // Horario: día de la semana (0 = domingo) → [abre, cierra] en minutos
+        const H = {
+          0: [660, 1350],
+          1: [780, 1320],
+          2: [780, 1320],
+          3: [780, 1320],
+          4: [780, 1320],
+          5: [780, 1380],
+          6: [780, 1380],
+        };
+        // ---------------------------------------------------------
+        const $ = (s) => document.querySelector(s),
+          pad = (n) => String(n).padStart(2, "0");
+        const wa = (t) =>
+          "https://wa.me/" + WA + "?text=" + encodeURIComponent(t);
+        const money = (n) => "$" + Math.round(n).toLocaleString("es-CO");
+        const hm = (m) => {
+          const h = Math.floor(m / 60),
+            mi = m % 60,
+            ap = h >= 12 ? "p. m." : "a. m.";
+          return ((h % 12 || 12) + (mi ? ":" + pad(mi) : "") + " " + ap).replace(/ /g, "\u00a0"); // sin cortes de línea
+        };
+        $("#waTop").href = $("#waBot").href = wa(
+          "Hola Pool Bahía, quiero información sobre el pasadía 🏊",
+        );
+        $("#maps").href = MAPS;
 
-// Precios actuales desde la app (si no hay conexión, quedan los de la página)
-const rpc=(fn,b)=>fetch(SB+'/rest/v1/rpc/'+fn,{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify(b||{})}).then(r=>r.ok?r.json():Promise.reject(r.status));
-rpc('info_precios').then(L=>L.forEach(p=>{const e=document.querySelector('[data-m="'+p.manilla+'"]');if(e)e.textContent=money(p.precio)})).catch(()=>{});
+        // Hora de Colombia, para saber si está abierto
+        const bog = () => {
+          const p = new Intl.DateTimeFormat("en-US", {
+              timeZone: "America/Bogota",
+              weekday: "short",
+              hour: "2-digit",
+              minute: "2-digit",
+              hourCycle: "h23",
+              year: "numeric",
+              month: "2-digit",
+              day: "2-digit",
+            }).formatToParts(new Date()),
+            g = (t) => p.find((x) => x.type === t).value;
+          return {
+            dw: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(
+              g("weekday"),
+            ),
+            min: +g("hour") * 60 + +g("minute"),
+            ymd: g("year") + "-" + g("month") + "-" + g("day"),
+          };
+        };
+        const now = bog();
+        document.querySelectorAll("#hrs tr").forEach((r) => {
+          if (r.dataset.d.split(",").includes(String(now.dw)))
+            r.classList.add("hoy");
+        });
+        // ---------- Horario de cada día, sin las horas de los eventos privados ----------
+        let EVH = {}; // fecha → [[inicio, fin], ...] del evento, en minutos
+        const mins = (t) => {
+          const x = /^(\d{1,2}):(\d{2})/.exec(t || "");
+          return x ? +x[1] * 60 + +x[2] : null;
+        };
+        // "la 1 p. m." / "las 2 p. m."
+        const art = (m) =>
+          (Math.floor(m / 60) % 12 === 1 ? "la " : "las ") + hm(m % 1440);
+        const rango = ([i, j]) =>
+          i <= 0 && j >= 1440
+            ? "todo el día"
+            : j >= 1440
+              ? "desde " + art(i)
+              : "de " + hm(i) + " a " + hm(j);
+        // Día k a partir de hoy: horario abierto al público (se quitan las
+        // horas del evento; los ratos de menos de 1 hora no se cuentan)
+        const dia = (k) => {
+          const [y, m, d] = now.ymd.split("-").map(Number),
+            x = new Date(y, m - 1, d + k),
+            f = x.getFullYear() + "-" + pad(x.getMonth() + 1) + "-" + pad(x.getDate()),
+            ev = EVH[f] || [];
+          let op = [H[x.getDay()].slice()];
+          ev.forEach(([i, j]) => {
+            op = op.flatMap(([a, b]) => [
+              [a, Math.min(b, i)],
+              [Math.max(a, j), b],
+            ]);
+          });
+          return { k, f, ev, op: op.filter(([a, b]) => b - a >= 60) };
+        };
+        const nomDia = (d, larga) =>
+          d.k === 0
+            ? "hoy"
+            : d.k === 1
+              ? "mañana"
+              : "el " +
+                new Date(d.f + "T12:00")
+                  .toLocaleDateString(
+                    "es-CO",
+                    larga
+                      ? { weekday: "long", day: "numeric", month: "long" }
+                      : { weekday: "long" },
+                  )
+                  .replace(",", "");
+        // Etiqueta "Abierto ahora / Cerrado · abrimos…"
+        const estado = () => {
+          const e = $("#est"),
+            s = e.querySelector("span"),
+            t = dia(0),
+            m = now.min,
+            cur = t.op.find(([a, b]) => m >= a && m < b);
+          e.classList.remove("ab", "ce");
+          if (cur) {
+            e.classList.add("ab");
+            s.textContent =
+              "Abierto ahora · hasta " +
+              art(cur[1]) +
+              (t.ev.some(([i]) => i === cur[1]) ? " (luego evento privado)" : "");
+            return;
+          }
+          e.classList.add("ce");
+          const enEv = t.ev.some(([i, j]) => m >= i && m < j),
+            nx = t.op.find(([a]) => a > m);
+          if (nx) {
+            s.textContent =
+              (enEv ? "Cerrado por evento privado" : "Cerrado") +
+              " · hoy abrimos a " +
+              art(nx[0]);
+            return;
+          }
+          const P = [
+            enEv || (t.ev.length && !t.op.length)
+              ? "Hoy cerrado por evento privado"
+              : "Cerrado",
+          ];
+          for (let k = 1; k <= 7; k++) {
+            const d = dia(k);
+            if (!d.op.length) {
+              if (d.ev.length) P.push(nomDia(d) + " cerrado por evento privado");
+              continue;
+            }
+            P.push(
+              nomDia(d) +
+                " abrimos a " +
+                art(d.op[0][0]) +
+                (d.ev.length
+                  ? " (evento privado " + d.ev.map(rango).join(" y ") + ")"
+                  : ""),
+            );
+            break;
+          }
+          s.textContent = P.join(" · ");
+        };
+        estado();
 
-// Calendario de disponibilidad para eventos
-let OC=new Set(),OK=false,off=0,sel='';
-const MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
-const draw=()=>{const[y0,m0]=now.ymd.split('-').map(Number),d=new Date(y0,m0-1+off,1),y=d.getFullYear(),mo=d.getMonth(),n=new Date(y,mo+1,0).getDate(),sh=(d.getDay()+6)%7;
-$('#mTit').textContent=MES[mo][0].toUpperCase()+MES[mo].slice(1)+' '+y;$('#mAnt').disabled=off<=0;$('#mAnt').style.opacity=off<=0?.35:1;
-let h=['L','M','M','J','V','S','D'].map(x=>'<em>'+x+'</em>').join('')+'<span></span>'.repeat(sh);
-for(let k=1;k<=n;k++){const f=y+'-'+pad(mo+1)+'-'+pad(k),ps=f<now.ymd,oc=OC.has(f);
-h+='<button type="button" class="cd '+(ps?'pas':oc?'res':'lib')+(f===sel?' sel':'')+(f===now.ymd?' hoy':'')+'" data-f="'+f+'"'+(ps?' disabled':'')+' aria-label="'+k+' de '+MES[mo]+(ps?'':oc?', reservado':', disponible')+'">'+k+'</button>'}
-$('#cal').innerHTML=h};
-$('#cal').addEventListener('click',e=>{const b=e.target.closest('.cd');if(!b||b.disabled)return;const f=b.dataset.f;
-if(OC.has(f)){$('#calMsg').textContent='Ese día ya está reservado. Elige otro día en verde.';return}
-sel=f;$('#fFe').value=f;check();draw();$('#calMsg').textContent='';$('#fPe').focus({preventScroll:true});$('#fEv').scrollIntoView({behavior:'smooth',block:'center'})});
-$('#mAnt').onclick=()=>{if(off>0){off--;draw()}};$('#mSig').onclick=()=>{if(off<12){off++;draw()}};
-const check=()=>{const f=$('#fFe').value,a=$('#fAv');a.className='av';if(!f||!OK)return;
-if(f<now.ymd){a.className='av no';a.textContent='Esa fecha ya pasó.'}
-else if(OC.has(f)){a.className='av no';a.innerHTML='<svg class=ico aria-hidden=true><use href=#i-busy></use></svg> Ese día ya está reservado. Elige otra fecha.'}
-else{a.className='av ok';a.innerHTML='<svg class=ico aria-hidden=true><use href=#i-check></use></svg> ¡Ese día está disponible!'}};
-$('#fFe').min=now.ymd;$('#fFe').addEventListener('change',()=>{sel=$('#fFe').value;check();draw()});
-draw();
-{const[y,m]=now.ymd.split('-').map(Number),h=new Date(y,m+12,1);
-rpc('info_ocupados',{p_desde:now.ymd,p_hasta:h.getFullYear()+'-'+pad(h.getMonth()+1)+'-01'}).then(L=>{OC=new Set(L.map(x=>String(x.fecha).slice(0,10)));OK=true;draw();check()})
-.catch(()=>{$('#calMsg').textContent='No pudimos cargar la disponibilidad. Escríbenos por WhatsApp y te confirmamos la fecha.'})}
+        // Precios actuales desde la app (si no hay conexión, quedan los de la página)
+        const rpc = (fn, b) =>
+          fetch(SB + "/rest/v1/rpc/" + fn, {
+            method: "POST",
+            headers: { apikey: KEY, "Content-Type": "application/json" },
+            body: JSON.stringify(b || {}),
+          }).then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
+        rpc("info_precios")
+          .then((L) =>
+            L.forEach((p) => {
+              const e = document.querySelector('[data-m="' + p.manilla + '"]');
+              if (e) e.textContent = money(p.precio);
+            }),
+          )
+          .catch(() => {});
 
-// Cotización por WhatsApp con el mensaje ya escrito
-const saVer=()=>{const n=$('#fTi').value==='Cumpleaños de niños';$('#fSaL').style.display=n?'flex':'none';if(!n)$('#fSa').checked=false};
-$('#fTi').addEventListener('change',saVer);saVer();
-$('#fEv').addEventListener('submit',e=>{e.preventDefault();const f=$('#fFe').value,p=$('#fPe').value,t=$('#fTi').value,no=$('#fNo').value.trim();
-if(!f){$('#fFe').focus();const a=$('#fAv');a.className='av no';a.textContent='Elige la fecha del evento.';return}
-const fl=new Date(f+'T12:00').toLocaleDateString('es-CO',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-const msg='Hola Pool Bahía 👋 Quiero cotizar un evento:\n• Tipo: '+t+'\n• Fecha: '+fl+(p?'\n• Personas: '+p:'')+($('#fSa').checked?'\n• Extra: saltarín ($50.000)':'')+(no?'\n• Nombre: '+no:'')+'\n¿Me cuentan precio y disponibilidad?';
-location.href=wa(msg)});
-}
-</script>
-</body>
+        // Calendario de disponibilidad para eventos
+        let OC = new Set(),
+          OK = false,
+          off = 0,
+          sel = "";
+        const MES = [
+          "enero",
+          "febrero",
+          "marzo",
+          "abril",
+          "mayo",
+          "junio",
+          "julio",
+          "agosto",
+          "septiembre",
+          "octubre",
+          "noviembre",
+          "diciembre",
+        ];
+        const draw = () => {
+          const [y0, m0] = now.ymd.split("-").map(Number),
+            d = new Date(y0, m0 - 1 + off, 1),
+            y = d.getFullYear(),
+            mo = d.getMonth(),
+            n = new Date(y, mo + 1, 0).getDate(),
+            sh = (d.getDay() + 6) % 7;
+          $("#mTit").textContent =
+            MES[mo][0].toUpperCase() + MES[mo].slice(1) + " " + y;
+          $("#mAnt").disabled = off <= 0;
+          $("#mAnt").style.opacity = off <= 0 ? 0.35 : 1;
+          let h =
+            ["L", "M", "M", "J", "V", "S", "D"]
+              .map((x) => "<em>" + x + "</em>")
+              .join("") + "<span></span>".repeat(sh);
+          for (let k = 1; k <= n; k++) {
+            const f = y + "-" + pad(mo + 1) + "-" + pad(k),
+              ps = f < now.ymd,
+              oc = OC.has(f);
+            h +=
+              '<button type="button" class="cd ' +
+              (ps ? "pas" : oc ? "res" : "lib") +
+              (f === sel ? " sel" : "") +
+              (f === now.ymd ? " hoy" : "") +
+              '" data-f="' +
+              f +
+              '"' +
+              (ps ? " disabled" : "") +
+              ' aria-label="' +
+              k +
+              " de " +
+              MES[mo] +
+              (ps ? "" : oc ? ", reservado" : ", disponible") +
+              '">' +
+              k +
+              "</button>";
+          }
+          $("#cal").innerHTML = h;
+        };
+        $("#cal").addEventListener("click", (e) => {
+          const b = e.target.closest(".cd");
+          if (!b || b.disabled) return;
+          const f = b.dataset.f;
+          if (OC.has(f)) {
+            $("#calMsg").textContent =
+              "Ese día ya está reservado. Elige otro día en verde.";
+            return;
+          }
+          sel = f;
+          $("#fFe").value = f;
+          check();
+          draw();
+          $("#calMsg").textContent = "";
+          $("#fPe").focus({ preventScroll: true });
+          $("#fEv").scrollIntoView({ behavior: "smooth", block: "center" });
+        });
+        $("#mAnt").onclick = () => {
+          if (off > 0) {
+            off--;
+            draw();
+          }
+        };
+        $("#mSig").onclick = () => {
+          if (off < 12) {
+            off++;
+            draw();
+          }
+        };
+        const check = () => {
+          const f = $("#fFe").value,
+            a = $("#fAv");
+          a.className = "av";
+          if (!f || !OK) return;
+          if (f < now.ymd) {
+            a.className = "av no";
+            a.textContent = "Esa fecha ya pasó.";
+          } else if (OC.has(f)) {
+            a.className = "av no";
+            a.innerHTML =
+              "<svg class=ico aria-hidden=true><use href=#i-busy></use></svg> Ese día ya está reservado. Elige otra fecha.";
+          } else {
+            a.className = "av ok";
+            a.innerHTML =
+              "<svg class=ico aria-hidden=true><use href=#i-check></use></svg> ¡Ese día está disponible!";
+          }
+        };
+        $("#fFe").min = now.ymd;
+        $("#fFe").addEventListener("change", () => {
+          sel = $("#fFe").value;
+          check();
+          draw();
+        });
+        draw();
+        {
+          const [y, m] = now.ymd.split("-").map(Number),
+            h = new Date(y, m + 12, 1);
+          rpc("info_ocupados", {
+            p_desde: now.ymd,
+            p_hasta: h.getFullYear() + "-" + pad(h.getMonth() + 1) + "-01",
+          })
+            .then((L) => {
+              OC = new Set(L.map((x) => String(x.fecha).slice(0, 10)));
+              EVH = {};
+              L.forEach((x) => {
+                const f = String(x.fecha).slice(0, 10);
+                let i = mins(x.hora_ini),
+                  j = mins(x.hora_fin);
+                // Sin horario (eventos viejos): se toma todo el día cerrado
+                if (i == null || j == null) [i, j] = [0, 1440];
+                else if (j <= i) j = 1440; // termina después de medianoche
+                (EVH[f] = EVH[f] || []).push([i, j]);
+              });
+              OK = true;
+              draw();
+              check();
+              avisoEv();
+            })
+            .catch(() => {
+              $("#calMsg").textContent =
+                "No pudimos cargar la disponibilidad. Escríbenos por WhatsApp y te confirmamos la fecha.";
+            });
+        }
+
+        // Aviso: días con evento privado (hoy y los próximos DIAS_AVISO días)
+        const DIAS_AVISO = 7;
+        let EV = null; // líneas del aviso
+        const avisoEv = () => {
+          const L = [];
+          for (let k = 0; k < DIAS_AVISO; k++) {
+            const d = dia(k);
+            if (!d.ev.length) continue;
+            if (k === 0 && d.ev.every(([, j]) => j <= now.min)) continue; // ya pasó
+            let n = nomDia(d, true);
+            n = n[0].toUpperCase() + n.slice(1);
+            L.push(
+              d.op.length
+                ? n +
+                    " tenemos un evento privado " +
+                    d.ev.map(rango).join(" y ") +
+                    ". " +
+                    (k === 0 ? "Hoy" : "Ese día") +
+                    " el pasadía atiende " +
+                    d.op.map(([a, b]) => "de " + hm(a) + " a " + hm(b)).join(" y ") +
+                    "."
+                : n + " no habrá servicio de pasadía porque tenemos un evento privado.",
+            );
+          }
+          estado();
+          const a = $("#aviso");
+          EV = L.length ? L : null;
+          a.hidden = !EV;
+          if (EV)
+            a.querySelector("span").textContent = EV.join("\n").replace(
+              /\.\./g,
+              ".",
+            );
+        };
+        // Antes de abrir WhatsApp, si hay un evento cerca se muestra el aviso
+        const dlg = $("#dlgEv");
+        document.querySelectorAll("#waTop, #waBot").forEach((b) =>
+          b.addEventListener("click", (e) => {
+            if (!EV || !dlg.showModal) return;
+            e.preventDefault();
+            $("#dlgEvP").textContent = (EV.join("\n") + "\n¡Te esperamos!").replace(
+              /\.\./g,
+              ".",
+            );
+            $("#dlgEvGo").href = b.href;
+            dlg.showModal();
+          }),
+        );
+        $("#dlgEvNo").onclick = () => dlg.close();
+        dlg.addEventListener("click", (e) => {
+          if (e.target === dlg) dlg.close();
+        });
+
+        // Cotización por WhatsApp con el mensaje ya escrito
+        $("#fEv").addEventListener("submit", (e) => {
+          e.preventDefault();
+          const f = $("#fFe").value,
+            p = $("#fPe").value,
+            t = $("#fTi").value,
+            no = $("#fNo").value.trim();
+          if (!f) {
+            $("#fFe").focus();
+            const a = $("#fAv");
+            a.className = "av no";
+            a.textContent = "Elige la fecha del evento.";
+            return;
+          }
+          const fl = new Date(f + "T12:00").toLocaleDateString("es-CO", {
+            weekday: "long",
+            day: "numeric",
+            month: "long",
+            year: "numeric",
+          });
+          const msg =
+            "Hola Pool Bahía 👋 Quiero cotizar un evento:\n• Tipo: " +
+            t +
+            "\n• Fecha: " +
+            fl +
+            (p ? "\n• Personas: " + p : "") +
+            (no ? "\n• Nombre: " + no : "") +
+            "\n¿Me cuentan precio y disponibilidad?";
+          location.href = wa(msg);
+        });
+      }
+    </script>
+  </body>
 </html>
